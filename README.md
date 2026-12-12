@@ -9,7 +9,7 @@ UPBGE 0.50 ve Python ile geliştirilen dosya tabanlı kule savunma oyunu.
 3. Oyunu UPBGE Player ile başlatın.
 4. `1`, `2` ve `3` tuşlarıyla sırasıyla simit, çaydanlık ve lokum kulesini seçin. Boş yuvaya sol tıklayarak kule kurun; dolu yuvaya tıklayarak kuleyi seçin.
 
-Sahne ve oyun betikleri `oyun.blend` dosyasına gömülüdür. Ses efektleri `assets` klasöründe bulunmalıdır.
+Sahne ve oyun betikleri `oyun.blend` dosyasına gömülüdür.
 
 ## Testler
 
