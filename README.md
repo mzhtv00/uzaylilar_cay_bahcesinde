@@ -23,7 +23,7 @@ python test_calistir.py paket_ornek
 ## Proje yapısı
 
 - `kurallar.py`: Motor bağımsız oyun kuralları ve simülasyon.
-- `oyun_bge.py`: UPBGE girişleri, sahne eşlemesi, HUD, ses ve rekor kaydı.
+- `oyun_bge.py`: UPBGE girişleri, sahne eşlemesi, HUD ve rekor kaydı.
 - `sahne_olustur.py`: Oyun sahnesi ve nesne havuzlarının üretimi.
 - `deneme_verileri/`: Senaryo veri kümeleri.
 - `paket_ornek/`: Sağlanan regresyon testleri.
